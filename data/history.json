@@ -3,7 +3,7 @@
     "title": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation",
     "url": "https://www.rmit.edu.au/about/schools-colleges/engineering/research/research-groups/sustainable-engineering-systems-research-group/projects/life-cycle-assessment",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "last_score": 67,
     "last_status": "open_or_unknown",
     "content_hash": "4eef59ba2282448a7ccb",
@@ -13,7 +13,7 @@
     "title": "Our Group",
     "url": "https://sustainablesystems.civmin.utoronto.ca/our-group/",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "last_score": 51,
     "last_status": "open_or_unknown",
     "content_hash": "62e67077512c0b29f39d",
@@ -23,20 +23,20 @@
     "title": "PhD in Administration – Logistics and Operations Management",
     "url": "https://www.hec.ca/en/programs/phd/phd-logistics-and-operations-management",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "last_score": 52,
     "last_status": "open_or_unknown",
-    "content_hash": "e9c7d05dd886db084964",
+    "content_hash": "23114b5f29dd658d9022",
     "misses": 0
   },
   "4f446615732a6f41b8b29469": {
     "title": "Doctorat en administration (Ph. D.) – gestion des opérations et de la logistique",
     "url": "https://www.hec.ca/programmes/phd/phd-gestion-operations-et-logistique",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "last_score": 51,
     "last_status": "open_or_unknown",
-    "content_hash": "0c9536c993edbd42dee7",
+    "content_hash": "eecbabb154964b9989a3",
     "misses": 0
   },
   "86126f9929ccc2dc25230c55": {
@@ -78,5 +78,15 @@
     "last_status": "open_or_unknown",
     "content_hash": "b4f802da63e4d5d75a29",
     "misses": 7
+  },
+  "810e43e9927839634beb31f8": {
+    "title": "PhD Optimization of circular Controlled Environment Agricultural Systems.",
+    "url": "https://www.wur.nl/en/vacancy/phd-optimization-circular-controlled-environment-agricultural-systems",
+    "first_seen": "2026-11-30T18:52:38+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
+    "last_score": 40,
+    "last_status": "open_or_unknown",
+    "content_hash": "d57cbac18e002cdce3b6",
+    "misses": 0
   }
 }

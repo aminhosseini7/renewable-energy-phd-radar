@@ -141,7 +141,7 @@
     "action_reason": "Keep for reference unless funding or fit evidence improves.",
     "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "is_new": false,
     "is_changed": false,
     "stale": false,
@@ -282,7 +282,7 @@
       "country": 89,
       "deadline": 25,
       "confidence": 91,
-      "newness": 10
+      "newness": 70
     },
     "fit_reasons": [
       "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -298,15 +298,15 @@
     "action_reason": "Keep for reference unless funding or fit evidence improves.",
     "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
     "stale": false,
-    "content_hash": "e9c7d05dd886db084964",
+    "content_hash": "23114b5f29dd658d9022",
     "structured": false,
     "date_posted": "",
     "employment_type": "",
-    "strategic_score": 67,
+    "strategic_score": 68,
     "actionability_score": 70,
     "golden_match": false
   },
@@ -431,7 +431,7 @@
       "country": 89,
       "deadline": 25,
       "confidence": 87,
-      "newness": 10
+      "newness": 70
     },
     "fit_reasons": [
       "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -447,15 +447,15 @@
     "action_reason": "Keep for reference unless funding or fit evidence improves.",
     "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
     "stale": false,
-    "content_hash": "0c9536c993edbd42dee7",
+    "content_hash": "eecbabb154964b9989a3",
     "structured": false,
     "date_posted": "",
     "employment_type": "",
-    "strategic_score": 66,
+    "strategic_score": 67,
     "actionability_score": 69,
     "golden_match": false
   },
@@ -603,7 +603,7 @@
     "action_reason": "Keep for reference unless funding or fit evidence improves.",
     "excerpt": "ore Research Associates Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Daniel Posen Topic: Integrated decarbonization of Canada’s transportation and electricity systems under large-scale vehicle electrification, using the Temoa energy system optimization model to represent consumer technology adoption and EV charging flexibility Postdoctoral Fellows Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Danie",
     "first_seen": "2026-08-23T19:15:07+00:00",
-    "last_seen": "2026-11-29T15:22:01+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
     "is_new": false,
     "is_changed": false,
     "stale": false,
@@ -613,6 +613,160 @@
     "employment_type": "",
     "strategic_score": 65,
     "actionability_score": 67,
+    "golden_match": false
+  },
+  {
+    "fingerprint": "810e43e9927839634beb31f8",
+    "title": "PhD Optimization of circular Controlled Environment Agricultural Systems.",
+    "source": "WUR PhD jobs",
+    "university": "Wageningen University & Research",
+    "country": "Netherlands",
+    "city": "Wageningen",
+    "institution_priority": 97,
+    "country_priority": 100,
+    "country_score": 89,
+    "kind": "discovered_page",
+    "opportunity_type": "Direct vacancy",
+    "precision_tier": "C",
+    "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+    "core_dimensions": {
+      "domain": 17,
+      "network": 17,
+      "methods": 19,
+      "sustainability": 15
+    },
+    "url": "https://www.wur.nl/en/vacancy/phd-optimization-circular-controlled-environment-agricultural-systems",
+    "research_fit": 40,
+    "paper1_score": 36,
+    "paper2_score": 28,
+    "trajectory_score": 65,
+    "paper1_dimensions": {
+      "domain": 17,
+      "network": 0,
+      "optimization": 19,
+      "uncertainty": 0,
+      "solution_methods": 0
+    },
+    "paper2_dimensions": {
+      "domain": 0,
+      "network": 7,
+      "investment_methods": 0,
+      "sustainability": 13,
+      "multiobjective": 8
+    },
+    "trajectory_dimensions": {
+      "renewable_fuels": 8,
+      "supply_chain": 17,
+      "quantitative_methods": 15,
+      "sustainability": 15,
+      "strategic_decisions": 10
+    },
+    "keyword_hits": [
+      "biomass",
+      "biobased",
+      "mathematical optimization",
+      "operations research",
+      "optimization model",
+      "logistics",
+      "greenhouse gas",
+      "emissions",
+      "land use",
+      "multi-objective optimization",
+      "supply chain",
+      "optimization",
+      "sustainability",
+      "sustainable",
+      "energy consumption",
+      "location",
+      "planning",
+      "scenario"
+    ],
+    "penalty_hits": [],
+    "why_match": [
+      "Paper 1: optimization 19, domain 17",
+      "Paper 2: sustainability 13, multiobjective 8, network 7"
+    ],
+    "frontier_score": 8,
+    "frontier_dimensions": {
+      "advanced_uncertainty": 0,
+      "adaptive_investment": 0,
+      "multimodal_logistics": 0,
+      "technology_portfolio": 0,
+      "lifecycle_policy": 0,
+      "circular_agri_bioeconomy": 0,
+      "large_scale_methods": 8
+    },
+    "frontier_hits": [
+      "large-scale optimization"
+    ],
+    "frontier_themes": [
+      "large_scale_methods"
+    ],
+    "funding": "Confirmed",
+    "funding_evidence": [
+      "fully funded",
+      "funded PhD",
+      "salary",
+      "salary range"
+    ],
+    "funding_amounts": [
+      "€ 3.204",
+      "€ 4.051",
+      "€320",
+      "€405",
+      "€3204 - €4051"
+    ],
+    "funding_model": "salaried",
+    "funding_eligible": true,
+    "funding_score": 100,
+    "funding_certainty": 100,
+    "funding_verdict": "Salaried doctoral employment",
+    "strict_funding_verified": true,
+    "deadline": "",
+    "deadline_evidence": "",
+    "days_to_deadline": null,
+    "deadline_score": 25,
+    "status": "open_or_unknown",
+    "potential_supervisor": "Sander de Leeuw",
+    "supervisor_score": 96,
+    "supervisor_confirmed_on_page": true,
+    "data_confidence": 91,
+    "priority_components": {
+      "research_fit": 40,
+      "frontier": 8,
+      "funding": 100,
+      "supervisor": 96,
+      "institution": 97,
+      "country": 89,
+      "deadline": 25,
+      "confidence": 91,
+      "newness": 100
+    },
+    "fit_reasons": [
+      "Extends the shared operations-research trajectory across renewable-fuel supply chains.",
+      "Strongest dimensions: Paper 1 optimization, Paper 1 domain, Paper 2 sustainability, Paper 2 multiobjective.",
+      "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+      "Supervisor alignment: Sander de Leeuw (named on the page)."
+    ],
+    "watchouts": [
+      "No reliable deadline was detected; check the official page manually."
+    ],
+    "continuation_label": "Strong research-trajectory fit",
+    "next_action": "Low priority",
+    "action_rank": 20,
+    "action_reason": "Keep for reference unless funding or fit evidence improves.",
+    "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
+    "first_seen": "2026-11-30T18:52:38+00:00",
+    "last_seen": "2026-11-30T18:52:38+00:00",
+    "is_new": true,
+    "is_changed": false,
+    "stale": false,
+    "content_hash": "d57cbac18e002cdce3b6",
+    "structured": false,
+    "date_posted": "",
+    "employment_type": "",
+    "strategic_score": 64,
+    "actionability_score": 75,
     "golden_match": false
   }
 ]
