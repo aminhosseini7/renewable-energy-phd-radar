@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T12:44:57+00:00",
+  "checked_at": "2026-12-27T12:56:08+00:00",
   "golden_matches": [],
   "action_counts": {
     "Low priority": 5
@@ -153,7 +153,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "re Postdoctoral Fellows Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Daniel Posen Topic: Integrated decarbonization of Canada’s transportation and electricity systems under large-scale vehicle electrification, using the Temoa energy system optimization model to represent consumer technology adoption and EV charging flexibility Name: Dr. Yamil Andrés Essus Pradel Supervisor(s): Dr. Daniel Posen Topic: Software develop",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -310,7 +310,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -459,7 +459,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -613,7 +613,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -767,7 +767,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
       "first_seen": "2026-11-30T18:52:38+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -789,7 +789,7 @@
       "url": "https://www.unsw.edu.au/research/hdr/our-research-degrees/phd",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 129
+      "consecutive_failures": 130
     },
     {
       "source": "Monash Engineering PhD project directory",
@@ -797,15 +797,15 @@
       "url": "https://www.monash.edu/engineering/future-students/graduate-research/phd/projects",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 129
+      "consecutive_failures": 130
     },
     {
       "source": "DAAD PhDGermany international doctoral vacancies",
       "country": "Germany",
       "url": "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/",
-      "health_score": 34,
+      "health_score": 33,
       "health_label": "degraded",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "source": "Monash graduate research scholarships",
@@ -813,7 +813,7 @@
       "url": "https://www.monash.edu/graduate-research/study/scholarships",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 129
+      "consecutive_failures": 130
     },
     {
       "source": "University of Melbourne graduate research scholarships",
@@ -821,10 +821,114 @@
       "url": "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 129
+      "consecutive_failures": 130
     }
   ],
   "supervisor_changes": [
+    {
+      "name": "Göran Berndes",
+      "university": "Chalmers University of Technology",
+      "country": "Sweden",
+      "city": "Gothenburg",
+      "url": "https://research.chalmers.se/en/person/frtgb",
+      "focus": "bioenergy; biomass systems; land use; biorefineries; sustainable value chains; lifecycle and climate impacts",
+      "research_fit": 41,
+      "paper1_score": 41,
+      "paper2_score": 26,
+      "trajectory_score": 60,
+      "paper1_dimensions": {
+        "domain": 34,
+        "network": 0,
+        "optimization": 0,
+        "uncertainty": 7,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 9,
+        "network": 0,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 25,
+        "supply_chain": 16,
+        "quantitative_methods": 0,
+        "sustainability": 15,
+        "strategic_decisions": 4
+      },
+      "keyword_hits": [
+        "biomass",
+        "crop residue",
+        "biofuel",
+        "biofuels",
+        "bioethanol",
+        "bioenergy",
+        "renewable fuel",
+        "uncertainties",
+        "life cycle assessment",
+        "greenhouse gas",
+        "emissions",
+        "land use",
+        "supply chain",
+        "value chain",
+        "sustainability",
+        "sustainable",
+        "lifecycle",
+        "life cycle",
+        "carbon",
+        "scenario"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: domain 34, uncertainty 7",
+        "Paper 2: sustainability 13, domain 9"
+      ],
+      "frontier_score": 26,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 13,
+        "circular_agri_bioeconomy": 13,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "life cycle assessment",
+        "certification",
+        "agricultural waste",
+        "crop residues"
+      ],
+      "frontier_themes": [
+        "lifecycle_policy",
+        "circular_agri_bioeconomy"
+      ],
+      "institution_priority": 95,
+      "country_priority": 92,
+      "country_score": 88,
+      "opening_signals": [],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "lzons Berthelemot , Jimmy Ehnberg , Göran Berndes Energy Research and Social Science. Vol. 133 Journal article 2026 The carbon balance of green biorefineries is significantly impacted by the processing of fibrous side streams Andreas Rehn , Göran Berndes , Christel Cederberg Bioresource Technology Reports. Vol. 33 Journal article Show project 2026 On the interpretation of biogenic carbon flows in livestock LCAs: A comment on Blignaut et",
+      "page_ok": true,
+      "checked_at": "2026-12-27T12:56:08+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 41,
+        "frontier": 26,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 95,
+        "country": 88,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 44
+    },
     {
       "name": "Bhushan Gopaluni",
       "university": "University of British Columbia",
@@ -912,7 +1016,7 @@
       ],
       "excerpt": "26) Conventional single-slope solar stills are essential for decentralized freshwater production, yet their performance optimization is limited by small datasets and the nonlinear dynamics of desalination. This doctoral thesis addresses these constraints by developing and evaluating data-efficient supervised machine learning frameworks to predict freshwater productivity (Pstd, L/m²·day). The study integrates a novel high-performance sol",
       "page_ok": true,
-      "checked_at": "2026-12-26T12:44:57+00:00",
+      "checked_at": "2026-12-27T12:56:08+00:00",
       "data_confidence": 88,
       "is_changed": true,
       "opening_signal_changed": false,
@@ -992,7 +1096,7 @@
       "funding_evidence": [],
       "excerpt": "e Contact information Biography Research Are you the profile owner? Sign in to edit Research areas: Decision Analytics; Bioenergy; Energy Transition; Supply Chain Management; Project Management Contact information Email: f.mafakheri@concordia.ca Websites: Research Lab ENAP LinkedIn ORCID: 0000-0002-7991-4635 Google Scholar: View Google Scholar profile CV: View Fereshteh Mafakheri's CV Biography Education PhD, Decision Sciences (HEC - Un",
       "page_ok": true,
-      "checked_at": "2026-12-26T12:44:57+00:00",
+      "checked_at": "2026-12-27T12:56:08+00:00",
       "data_confidence": 88,
       "is_changed": true,
       "opening_signal_changed": false,
@@ -1153,7 +1257,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -1307,7 +1411,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
       "first_seen": "2026-11-30T18:52:38+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -1464,7 +1568,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -1613,7 +1717,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -1769,7 +1873,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "re Postdoctoral Fellows Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Daniel Posen Topic: Integrated decarbonization of Canada’s transportation and electricity systems under large-scale vehicle electrification, using the Temoa energy system optimization model to represent consumer technology adoption and EV charging flexibility Name: Dr. Yamil Andrés Essus Pradel Supervisor(s): Dr. Daniel Posen Topic: Software develop",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-26T12:44:57+00:00",
+      "last_seen": "2026-12-27T12:56:08+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -1789,9 +1893,9 @@
     "Program / supervisor lead": 1
   },
   "precision_filter_counts": {
-    "low_research_fit": 527,
-    "insufficient_opportunity_signal": 115,
-    "missing_doctoral_signal": 17,
+    "low_research_fit": 453,
+    "insufficient_opportunity_signal": 102,
+    "missing_doctoral_signal": 11,
     "precision_gate": 5
   },
   "coverage_gaps": [
