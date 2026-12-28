@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27T12:56:08+00:00",
+  "checked_at": "2026-12-28T16:02:58+00:00",
   "sources_total": 48,
-  "sources_ok": 39,
-  "pages_fetched": 369,
+  "sources_ok": 42,
+  "pages_fetched": 457,
   "structured_jobs_found": 10,
   "opportunities": 5,
   "active_opportunities": 5,
@@ -23,9 +23,9 @@
     "Program / supervisor lead": 1
   },
   "precision_filter_counts": {
-    "low_research_fit": 453,
-    "insufficient_opportunity_signal": 102,
-    "missing_doctoral_signal": 11,
+    "insufficient_opportunity_signal": 109,
+    "missing_doctoral_signal": 15,
+    "low_research_fit": 522,
     "precision_gate": 5
   },
   "precision_rejects": 5,
@@ -46,7 +46,7 @@
       "priority": 88
     }
   ],
-  "funding_routes": 17,
+  "funding_routes": 18,
   "target_countries": [
     "Netherlands",
     "Australia",
@@ -93,7 +93,7 @@
     },
     "Sweden": {
       "sources": 10,
-      "sources_ok": 6,
+      "sources_ok": 9,
       "opportunities": 0,
       "funding_eligible": 0,
       "strict_funded": 0,
@@ -212,7 +212,7 @@
     "full_funding_eligible_only": true
   },
   "supervisors_monitored": 36,
-  "supervisor_changes": 3,
+  "supervisor_changes": 4,
   "source_warnings": 5,
   "sources": [
     {
@@ -223,7 +223,7 @@
       "pages_fetched": 13,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -236,7 +236,7 @@
       "pages_fetched": 30,
       "matches": 1,
       "structured_jobs": 10,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -249,7 +249,7 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -262,20 +262,7 @@
       "pages_fetched": 9,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "WUR salaried PhD jobs",
-      "url": "https://www.wur.nl/en/jobs/phd-jobs",
-      "country": "Netherlands",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -288,7 +275,20 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "WUR salaried PhD jobs",
+      "url": "https://www.wur.nl/en/jobs/phd-jobs",
+      "country": "Netherlands",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -301,7 +301,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -314,7 +314,7 @@
       "pages_fetched": 7,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -327,7 +327,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -340,7 +340,7 @@
       "pages_fetched": 8,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -353,7 +353,7 @@
       "pages_fetched": 42,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -366,20 +366,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "University of Sydney RTP International",
-      "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
-      "country": "Australia",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -392,7 +379,20 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "University of Sydney RTP International",
+      "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "country": "Australia",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -405,7 +405,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -418,7 +418,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -431,10 +431,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 130
+      "consecutive_failures": 131
     },
     {
       "source": "Monash Engineering PhD project directory",
@@ -444,10 +444,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 130
+      "consecutive_failures": 131
     },
     {
       "source": "Monash graduate research scholarships",
@@ -457,10 +457,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 130
+      "consecutive_failures": 131
     },
     {
       "source": "University of Melbourne graduate research scholarships",
@@ -470,10 +470,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 130
+      "consecutive_failures": 131
     },
     {
       "source": "UBC Forestry PhD admissions and research",
@@ -483,7 +483,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -496,7 +496,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -509,7 +509,7 @@
       "pages_fetched": 12,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -522,7 +522,7 @@
       "pages_fetched": 19,
       "matches": 2,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -535,7 +535,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -548,7 +548,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -561,7 +561,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -574,7 +574,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -587,7 +587,7 @@
       "pages_fetched": 11,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -600,7 +600,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -613,7 +613,7 @@
       "pages_fetched": 10,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -626,7 +626,7 @@
       "pages_fetched": 8,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -639,7 +639,7 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -652,7 +652,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -665,20 +665,7 @@
       "pages_fetched": 32,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 99,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "RWTH Aachen salaried doctoral research jobs",
-      "url": "https://www.rwth-aachen.de/cms/root/Die-RWTH/Arbeiten-an-der-RWTH/~buym/RWTH-Jobportal/lidx/1/?asc=0&mobile=1&search=Phd&showall=1&sortby=STELLENBEZ",
-      "country": "Germany",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -691,8 +678,21 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 98,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 99,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "RWTH Aachen salaried doctoral research jobs",
+      "url": "https://www.rwth-aachen.de/cms/root/Die-RWTH/Arbeiten-an-der-RWTH/~buym/RWTH-Jobportal/lidx/1/?asc=0&mobile=1&search=Phd&showall=1&sortby=STELLENBEZ",
+      "country": "Germany",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
     },
@@ -704,23 +704,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 33,
       "health_label": "degraded",
-      "consecutive_failures": 4
-    },
-    {
-      "source": "Lund University vacancies",
-      "url": "https://www.lunduniversity.lu.se/vacancies",
-      "country": "Sweden",
-      "ok": true,
-      "pages_fetched": 10,
-      "matches": 0,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
+      "consecutive_failures": 5
     },
     {
       "source": "SLU jobs and doctoral vacancies",
@@ -730,7 +717,20 @@
       "pages_fetched": 4,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "Lund University vacancies",
+      "url": "https://www.lunduniversity.lu.se/vacancies",
+      "country": "Sweden",
+      "ok": true,
+      "pages_fetched": 10,
+      "matches": 0,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -743,7 +743,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -756,7 +756,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -769,7 +769,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -782,8 +782,34 @@
       "pages_fetched": 46,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
+      "checked_at": "2026-12-28T16:02:58+00:00",
       "health_score": 99,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "KTH doctoral employment and monthly salary route",
+      "url": "https://www.kth.se/en/utbildning/become-a-phd-student/introduction-to-doctoral-studies-at-kth-1.527044",
+      "country": "Sweden",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 99,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "KTH all vacancies",
+      "url": "https://www.kth.se/lediga-jobb/?l=en",
+      "country": "Sweden",
+      "ok": true,
+      "pages_fetched": 46,
+      "matches": 0,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
     },
@@ -791,40 +817,14 @@
       "source": "KTH vacant doctoral positions",
       "url": "https://www.kth.se/en/utbildning/become-a-phd-student/vacant-doctoral-positions-1.1411624",
       "country": "Sweden",
-      "ok": false,
-      "pages_fetched": 0,
+      "ok": true,
+      "pages_fetched": 41,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 80,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 98,
       "health_label": "healthy",
-      "consecutive_failures": 1
-    },
-    {
-      "source": "KTH all vacancies",
-      "url": "https://www.kth.se/lediga-jobb/?l=en",
-      "country": "Sweden",
-      "ok": false,
-      "pages_fetched": 0,
-      "matches": 0,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 80,
-      "health_label": "healthy",
-      "consecutive_failures": 1
-    },
-    {
-      "source": "KTH doctoral employment and monthly salary route",
-      "url": "https://www.kth.se/en/utbildning/become-a-phd-student/introduction-to-doctoral-studies-at-kth-1.527044",
-      "country": "Sweden",
-      "ok": false,
-      "pages_fetched": 0,
-      "matches": 0,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 80,
-      "health_label": "healthy",
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "source": "Lulea University of Technology vacancies",
@@ -834,10 +834,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-27T12:56:08+00:00",
-      "health_score": 73,
+      "checked_at": "2026-12-28T16:02:58+00:00",
+      "health_score": 65,
       "health_label": "watch",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     }
   ]
 }
