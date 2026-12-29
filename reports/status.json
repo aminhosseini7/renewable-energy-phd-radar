@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-28T16:02:58+00:00",
+  "checked_at": "2026-12-29T14:49:05+00:00",
   "sources_total": 48,
-  "sources_ok": 42,
-  "pages_fetched": 457,
+  "sources_ok": 43,
+  "pages_fetched": 462,
   "structured_jobs_found": 10,
   "opportunities": 5,
   "active_opportunities": 5,
@@ -23,9 +23,9 @@
     "Program / supervisor lead": 1
   },
   "precision_filter_counts": {
-    "insufficient_opportunity_signal": 109,
-    "missing_doctoral_signal": 15,
-    "low_research_fit": 522,
+    "low_research_fit": 529,
+    "insufficient_opportunity_signal": 116,
+    "missing_doctoral_signal": 18,
     "precision_gate": 5
   },
   "precision_rejects": 5,
@@ -93,7 +93,7 @@
     },
     "Sweden": {
       "sources": 10,
-      "sources_ok": 9,
+      "sources_ok": 10,
       "opportunities": 0,
       "funding_eligible": 0,
       "strict_funded": 0,
@@ -223,7 +223,7 @@
       "pages_fetched": 13,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -236,7 +236,7 @@
       "pages_fetched": 30,
       "matches": 1,
       "structured_jobs": 10,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -249,7 +249,7 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -262,20 +262,7 @@
       "pages_fetched": 9,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "TU Delft salaried PhD vacancies",
-      "url": "https://careers.tudelft.nl/go/All-jobs/9021002/?q=&title=PhD",
-      "country": "Netherlands",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -288,7 +275,20 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "TU Delft salaried PhD vacancies",
+      "url": "https://careers.tudelft.nl/go/All-jobs/9021002/?q=&title=PhD",
+      "country": "Netherlands",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -301,7 +301,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -314,7 +314,7 @@
       "pages_fetched": 7,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -327,7 +327,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -340,7 +340,7 @@
       "pages_fetched": 8,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -353,7 +353,7 @@
       "pages_fetched": 42,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -366,7 +366,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -379,7 +379,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -392,7 +392,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -405,7 +405,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -418,7 +418,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -431,10 +431,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 131
+      "consecutive_failures": 132
     },
     {
       "source": "Monash Engineering PhD project directory",
@@ -444,10 +444,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 131
+      "consecutive_failures": 132
     },
     {
       "source": "Monash graduate research scholarships",
@@ -457,10 +457,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 131
+      "consecutive_failures": 132
     },
     {
       "source": "University of Melbourne graduate research scholarships",
@@ -470,10 +470,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 131
+      "consecutive_failures": 132
     },
     {
       "source": "UBC Forestry PhD admissions and research",
@@ -483,7 +483,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -496,7 +496,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -509,7 +509,7 @@
       "pages_fetched": 12,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -522,7 +522,7 @@
       "pages_fetched": 19,
       "matches": 2,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -535,7 +535,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -548,7 +548,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -561,7 +561,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -574,7 +574,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -587,7 +587,7 @@
       "pages_fetched": 11,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -600,7 +600,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -613,7 +613,7 @@
       "pages_fetched": 10,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -626,7 +626,7 @@
       "pages_fetched": 8,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -639,20 +639,7 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "KIT IIP doctoral research jobs",
-      "url": "https://www.iip.kit.edu/english/455.php",
-      "country": "Germany",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -665,8 +652,21 @@
       "pages_fetched": 32,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 99,
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "KIT IIP doctoral research jobs",
+      "url": "https://www.iip.kit.edu/english/455.php",
+      "country": "Germany",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
     },
@@ -678,7 +678,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -691,7 +691,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -704,23 +704,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 33,
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 32,
       "health_label": "degraded",
-      "consecutive_failures": 5
-    },
-    {
-      "source": "SLU jobs and doctoral vacancies",
-      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/",
-      "country": "Sweden",
-      "ok": true,
-      "pages_fetched": 4,
-      "matches": 0,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
+      "consecutive_failures": 6
     },
     {
       "source": "Lund University vacancies",
@@ -730,7 +717,20 @@
       "pages_fetched": 10,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "SLU jobs and doctoral vacancies",
+      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/",
+      "country": "Sweden",
+      "ok": true,
+      "pages_fetched": 4,
+      "matches": 0,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -743,7 +743,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -756,7 +756,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -769,7 +769,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -782,7 +782,7 @@
       "pages_fetched": 46,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -795,7 +795,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -808,7 +808,7 @@
       "pages_fetched": 46,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -821,7 +821,7 @@
       "pages_fetched": 41,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
+      "checked_at": "2026-12-29T14:49:05+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -830,14 +830,14 @@
       "source": "Lulea University of Technology vacancies",
       "url": "https://www.ltu.se/en/about-the-university/work-with-us",
       "country": "Sweden",
-      "ok": false,
-      "pages_fetched": 0,
+      "ok": true,
+      "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-28T16:02:58+00:00",
-      "health_score": 65,
-      "health_label": "watch",
-      "consecutive_failures": 2
+      "checked_at": "2026-12-29T14:49:05+00:00",
+      "health_score": 91,
+      "health_label": "healthy",
+      "consecutive_failures": 0
     }
   ]
 }
