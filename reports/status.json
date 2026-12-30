@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T14:49:05+00:00",
+  "checked_at": "2026-12-30T13:56:48+00:00",
   "sources_total": 48,
   "sources_ok": 43,
   "pages_fetched": 462,
@@ -212,7 +212,7 @@
     "full_funding_eligible_only": true
   },
   "supervisors_monitored": 36,
-  "supervisor_changes": 4,
+  "supervisor_changes": 3,
   "source_warnings": 5,
   "sources": [
     {
@@ -223,20 +223,7 @@
       "pages_fetched": 13,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "WUR PhD jobs",
-      "url": "https://www.wur.nl/en/jobs/phd-jobs",
-      "country": "Netherlands",
-      "ok": true,
-      "pages_fetched": 30,
-      "matches": 1,
-      "structured_jobs": 10,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -249,7 +236,20 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "WUR PhD jobs",
+      "url": "https://www.wur.nl/en/jobs/phd-jobs",
+      "country": "Netherlands",
+      "ok": true,
+      "pages_fetched": 30,
+      "matches": 1,
+      "structured_jobs": 10,
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -262,7 +262,7 @@
       "pages_fetched": 9,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -275,7 +275,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -288,7 +288,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -301,7 +301,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -314,7 +314,7 @@
       "pages_fetched": 7,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -327,7 +327,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -340,7 +340,7 @@
       "pages_fetched": 8,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -353,7 +353,7 @@
       "pages_fetched": 42,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -366,7 +366,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -379,7 +379,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -392,7 +392,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -405,7 +405,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -418,7 +418,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -431,10 +431,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 132
+      "consecutive_failures": 133
     },
     {
       "source": "Monash Engineering PhD project directory",
@@ -444,10 +444,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 132
+      "consecutive_failures": 133
     },
     {
       "source": "Monash graduate research scholarships",
@@ -457,10 +457,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 132
+      "consecutive_failures": 133
     },
     {
       "source": "University of Melbourne graduate research scholarships",
@@ -470,10 +470,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 5,
       "health_label": "degraded",
-      "consecutive_failures": 132
+      "consecutive_failures": 133
     },
     {
       "source": "UBC Forestry PhD admissions and research",
@@ -483,7 +483,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -496,7 +496,7 @@
       "pages_fetched": 2,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -509,7 +509,7 @@
       "pages_fetched": 12,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -522,20 +522,7 @@
       "pages_fetched": 19,
       "matches": 2,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
-      "health_score": 100,
-      "health_label": "healthy",
-      "consecutive_failures": 0
-    },
-    {
-      "source": "UBC Forestry PhD funding route",
-      "url": "https://forestry.ubc.ca/future-students/graduate/thesis-based-degrees/doctor-of-philosophy/how-to-apply/",
-      "country": "Canada",
-      "ok": true,
-      "pages_fetched": 1,
-      "matches": 1,
-      "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -548,20 +535,20 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
     },
     {
-      "source": "HEC Montreal PhD funding",
-      "url": "https://www.hec.ca/en/programs/phd/phd-logistics-and-operations-management",
+      "source": "UBC Forestry PhD funding route",
+      "url": "https://forestry.ubc.ca/future-students/graduate/thesis-based-degrees/doctor-of-philosophy/how-to-apply/",
       "country": "Canada",
       "ok": true,
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -574,7 +561,20 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
+      "health_score": 100,
+      "health_label": "healthy",
+      "consecutive_failures": 0
+    },
+    {
+      "source": "HEC Montreal PhD funding",
+      "url": "https://www.hec.ca/en/programs/phd/phd-logistics-and-operations-management",
+      "country": "Canada",
+      "ok": true,
+      "pages_fetched": 1,
+      "matches": 1,
+      "structured_jobs": 0,
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -587,7 +587,7 @@
       "pages_fetched": 11,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -600,7 +600,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -613,7 +613,7 @@
       "pages_fetched": 10,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -626,7 +626,7 @@
       "pages_fetched": 8,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -639,7 +639,7 @@
       "pages_fetched": 36,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -652,7 +652,7 @@
       "pages_fetched": 32,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -665,7 +665,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -678,7 +678,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -691,7 +691,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -704,10 +704,10 @@
       "pages_fetched": 0,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 32,
       "health_label": "degraded",
-      "consecutive_failures": 6
+      "consecutive_failures": 7
     },
     {
       "source": "Lund University vacancies",
@@ -717,7 +717,7 @@
       "pages_fetched": 10,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -730,7 +730,7 @@
       "pages_fetched": 4,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -743,7 +743,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -756,7 +756,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -769,7 +769,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 100,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -782,7 +782,7 @@
       "pages_fetched": 46,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -795,7 +795,7 @@
       "pages_fetched": 1,
       "matches": 1,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 99,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -808,7 +808,7 @@
       "pages_fetched": 46,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -821,7 +821,7 @@
       "pages_fetched": 41,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 98,
       "health_label": "healthy",
       "consecutive_failures": 0
@@ -834,7 +834,7 @@
       "pages_fetched": 5,
       "matches": 0,
       "structured_jobs": 0,
-      "checked_at": "2026-12-29T14:49:05+00:00",
+      "checked_at": "2026-12-30T13:56:48+00:00",
       "health_score": 91,
       "health_label": "healthy",
       "consecutive_failures": 0
