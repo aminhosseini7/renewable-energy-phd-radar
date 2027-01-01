@@ -1,5 +1,466 @@
 {
   "new": [],
-  "changed": [],
-  "checked_at": "2026-12-31T14:11:37+00:00"
+  "changed": [
+    {
+      "fingerprint": "36e07fc2b11c9996294970c2",
+      "title": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation",
+      "source": "RMIT sustainable renewable-energy supply-chain project",
+      "university": "RMIT University",
+      "country": "Australia",
+      "city": "Melbourne",
+      "institution_priority": 90,
+      "country_priority": 98,
+      "country_score": 88,
+      "kind": "discovered_page",
+      "opportunity_type": "Funded project",
+      "precision_tier": "A",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 20,
+        "network": 19,
+        "methods": 20,
+        "sustainability": 15
+      },
+      "url": "https://www.rmit.edu.au/about/schools-colleges/engineering/research/research-groups/sustainable-engineering-systems-research-group/projects/life-cycle-assessment",
+      "research_fit": 67,
+      "paper1_score": 78,
+      "paper2_score": 32,
+      "trajectory_score": 79,
+      "paper1_dimensions": {
+        "domain": 20,
+        "network": 19,
+        "optimization": 10,
+        "uncertainty": 14,
+        "solution_methods": 4
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 19,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 17,
+        "supply_chain": 17,
+        "quantitative_methods": 20,
+        "sustainability": 15,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "biomass",
+        "bioenergy",
+        "supply chain design",
+        "operational planning",
+        "mathematical optimisation",
+        "uncertainty",
+        "uncertainties",
+        "Pareto",
+        "logistics",
+        "life cycle assessment",
+        "LCA",
+        "greenhouse gas",
+        "emissions",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainability",
+        "sustainable",
+        "life cycle",
+        "carbon",
+        "capacity",
+        "location",
+        "planning",
+        "scenario"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: domain 20, network 19, uncertainty 14",
+        "Paper 2: network 19, sustainability 13"
+      ],
+      "frontier_score": 19,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 12,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 7,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "maritime transport",
+        "intermodal",
+        "life cycle assessment"
+      ],
+      "frontier_themes": [
+        "multimodal_logistics",
+        "lifecycle_policy"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "stipend"
+      ],
+      "funding_amounts": [],
+      "funding_model": "competitive_full_funding",
+      "funding_eligible": true,
+      "funding_score": 86,
+      "funding_certainty": 86,
+      "funding_verdict": "Funding evidence detected — verify exact coverage",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Seyed Mojib Zahraee",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 87,
+      "priority_components": {
+        "research_fit": 67,
+        "frontier": 19,
+        "funding": 86,
+        "supervisor": 96,
+        "institution": 90,
+        "country": 88,
+        "deadline": 25,
+        "confidence": 87,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strong continuation of agricultural/biomass supply-chain network design and optimisation under uncertainty.",
+        "Strongest dimensions: Paper 1 domain, Paper 2 network, Paper 1 network, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Seyed Mojib Zahraee (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Strong continuation of Paper 1",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "80e7bbdf2d8eed69b823",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 72,
+      "actionability_score": 78,
+      "golden_match": false
+    },
+    {
+      "fingerprint": "7fc6df5376409cba5da68f4e",
+      "title": "PhD in Administration – Logistics and Operations Management",
+      "source": "HEC Montreal Logistics and Operations PhD",
+      "university": "HEC Montréal",
+      "country": "Canada",
+      "city": "Montreal",
+      "institution_priority": 86,
+      "country_priority": 96,
+      "country_score": 89,
+      "kind": "discovered_page",
+      "opportunity_type": "Research lead",
+      "precision_tier": "B",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 0,
+        "network": 25,
+        "methods": 25,
+        "sustainability": 4
+      },
+      "url": "https://www.hec.ca/en/programs/phd/phd-logistics-and-operations-management",
+      "research_fit": 52,
+      "paper1_score": 63,
+      "paper2_score": 18,
+      "trajectory_score": 64,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 20,
+        "optimization": 16,
+        "uncertainty": 14,
+        "solution_methods": 9
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 18,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 25,
+        "sustainability": 4,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "network design",
+        "facility location",
+        "operations research",
+        "optimization model",
+        "robust optimization",
+        "uncertainty",
+        "stochastic",
+        "risk",
+        "Pareto",
+        "decomposition",
+        "logistics",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainable",
+        "capacity",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 20, optimization 16, uncertainty 14",
+        "Paper 2: network 18"
+      ],
+      "frontier_score": 26,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 16,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 10
+      },
+      "frontier_hits": [
+        "distributionally robust",
+        "Benders decomposition",
+        "column generation",
+        "decomposition algorithm",
+        "branch-and-cut",
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty",
+        "large_scale_methods"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "tuition fees",
+        "remuneration"
+      ],
+      "funding_amounts": [
+        "$30,000 per year",
+        "$5,000",
+        "$0",
+        "$1,900",
+        "$1,900 per year"
+      ],
+      "funding_model": "guaranteed_package",
+      "funding_eligible": true,
+      "funding_score": 96,
+      "funding_certainty": 96,
+      "funding_verdict": "Guaranteed / minimum funding package",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Yossiri Adulyasak",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 91,
+      "priority_components": {
+        "research_fit": 52,
+        "frontier": 26,
+        "funding": 96,
+        "supervisor": 96,
+        "institution": 86,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 91,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Yossiri Adulyasak (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Adjacent research fit",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "a84626d45d445b7b8fc5",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 68,
+      "actionability_score": 70,
+      "golden_match": false
+    },
+    {
+      "fingerprint": "4f446615732a6f41b8b29469",
+      "title": "Doctorat en administration (Ph. D.) – gestion des opérations et de la logistique",
+      "source": "HEC Montreal Logistics and Operations PhD",
+      "university": "HEC Montréal",
+      "country": "Canada",
+      "city": "Montreal",
+      "institution_priority": 86,
+      "country_priority": 96,
+      "country_score": 89,
+      "kind": "discovered_page",
+      "opportunity_type": "Research lead",
+      "precision_tier": "B",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 0,
+        "network": 25,
+        "methods": 25,
+        "sustainability": 4
+      },
+      "url": "https://www.hec.ca/programmes/phd/phd-gestion-operations-et-logistique",
+      "research_fit": 51,
+      "paper1_score": 63,
+      "paper2_score": 18,
+      "trajectory_score": 61,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 20,
+        "optimization": 16,
+        "uncertainty": 14,
+        "solution_methods": 9
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 18,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 25,
+        "sustainability": 4,
+        "strategic_decisions": 7
+      },
+      "keyword_hits": [
+        "network design",
+        "facility location",
+        "operations research",
+        "optimization model",
+        "robust optimization",
+        "uncertainty",
+        "stochastic",
+        "risk",
+        "Pareto",
+        "decomposition",
+        "logistics",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainable",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 20, optimization 16, uncertainty 14",
+        "Paper 2: network 18"
+      ],
+      "frontier_score": 26,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 16,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 10
+      },
+      "frontier_hits": [
+        "distributionally robust",
+        "Benders decomposition",
+        "column generation",
+        "decomposition algorithm",
+        "branch-and-cut",
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty",
+        "large_scale_methods"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "salaried/guaranteed PhD funding model"
+      ],
+      "funding_amounts": [],
+      "funding_model": "guaranteed_package",
+      "funding_eligible": true,
+      "funding_score": 96,
+      "funding_certainty": 96,
+      "funding_verdict": "Guaranteed / minimum funding package",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Yossiri Adulyasak",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 87,
+      "priority_components": {
+        "research_fit": 51,
+        "frontier": 26,
+        "funding": 96,
+        "supervisor": 96,
+        "institution": 86,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 87,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Yossiri Adulyasak (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Adjacent research fit",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "2031d38ce1f5d726968f",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 67,
+      "actionability_score": 69,
+      "golden_match": false
+    }
+  ],
+  "checked_at": "2027-01-01T14:46:52+00:00"
 }

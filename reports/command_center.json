@@ -1,8 +1,9 @@
 {
-  "checked_at": "2026-12-31T14:11:37+00:00",
+  "checked_at": "2027-01-01T14:46:52+00:00",
   "golden_matches": [],
   "action_counts": {
-    "Low priority": 5
+    "Monitor": 1,
+    "Low priority": 4
   },
   "frontier_theme_counts": {
     "multimodal_logistics": 1,
@@ -153,7 +154,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "re Postdoctoral Fellows Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Daniel Posen Topic: Integrated decarbonization of Canada’s transportation and electricity systems under large-scale vehicle electrification, using the Temoa energy system optimization model to represent consumer technology adoption and EV charging flexibility Name: Dr. Yamil Andrés Essus Pradel Supervisor(s): Dr. Daniel Posen Topic: Software develop",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -294,7 +295,7 @@
         "country": 89,
         "deadline": 25,
         "confidence": 91,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -310,15 +311,15 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "23114b5f29dd658d9022",
+      "content_hash": "a84626d45d445b7b8fc5",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 67,
+      "strategic_score": 68,
       "actionability_score": 70,
       "golden_match": false
     },
@@ -443,7 +444,7 @@
         "country": 89,
         "deadline": 25,
         "confidence": 87,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -459,15 +460,15 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "eecbabb154964b9989a3",
+      "content_hash": "2031d38ce1f5d726968f",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 66,
+      "strategic_score": 67,
       "actionability_score": 69,
       "golden_match": false
     },
@@ -596,7 +597,7 @@
         "country": 88,
         "deadline": 25,
         "confidence": 87,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strong continuation of agricultural/biomass supply-chain network design and optimisation under uncertainty.",
@@ -613,15 +614,15 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "4eef59ba2282448a7ccb",
+      "content_hash": "80e7bbdf2d8eed69b823",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 71,
+      "strategic_score": 72,
       "actionability_score": 78,
       "golden_match": false
     },
@@ -740,7 +741,7 @@
       "potential_supervisor": "Sander de Leeuw",
       "supervisor_score": 96,
       "supervisor_confirmed_on_page": true,
-      "data_confidence": 91,
+      "data_confidence": 66,
       "priority_components": {
         "research_fit": 40,
         "frontier": 8,
@@ -749,8 +750,8 @@
         "institution": 97,
         "country": 89,
         "deadline": 25,
-        "confidence": 91,
-        "newness": 10
+        "confidence": 66,
+        "newness": 5
       },
       "fit_reasons": [
         "Extends the shared operations-research trajectory across renewable-fuel supply chains.",
@@ -762,526 +763,27 @@
         "No reliable deadline was detected; check the official page manually."
       ],
       "continuation_label": "Strong research-trajectory fit",
-      "next_action": "Low priority",
-      "action_rank": 20,
-      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "next_action": "Monitor",
+      "action_rank": 35,
+      "action_reason": "This record was not rediscovered in the current scan; verify the source before acting.",
       "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
       "first_seen": "2026-11-30T18:52:38+00:00",
       "last_seen": "2026-12-31T14:11:37+00:00",
       "is_new": false,
       "is_changed": false,
-      "stale": false,
+      "stale": true,
       "content_hash": "73de52ff36edb56a190c",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 62,
+      "strategic_score": 61,
       "actionability_score": 75,
-      "golden_match": false
+      "golden_match": false,
+      "misses": 1
     }
   ],
   "recent_new": [],
-  "recent_changed": [],
-  "source_warnings": [
-    {
-      "source": "UNSW HDR research degrees and projects",
-      "country": "Australia",
-      "url": "https://www.unsw.edu.au/research/hdr/our-research-degrees/phd",
-      "health_score": 5,
-      "health_label": "degraded",
-      "consecutive_failures": 134
-    },
-    {
-      "source": "Monash Engineering PhD project directory",
-      "country": "Australia",
-      "url": "https://www.monash.edu/engineering/future-students/graduate-research/phd/projects",
-      "health_score": 5,
-      "health_label": "degraded",
-      "consecutive_failures": 134
-    },
-    {
-      "source": "Monash graduate research scholarships",
-      "country": "Australia",
-      "url": "https://www.monash.edu/graduate-research/study/scholarships",
-      "health_score": 5,
-      "health_label": "degraded",
-      "consecutive_failures": 134
-    },
-    {
-      "source": "University of Melbourne graduate research scholarships",
-      "country": "Australia",
-      "url": "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships",
-      "health_score": 5,
-      "health_label": "degraded",
-      "consecutive_failures": 134
-    }
-  ],
-  "supervisor_changes": [
-    {
-      "name": "Göran Berndes",
-      "university": "Chalmers University of Technology",
-      "country": "Sweden",
-      "city": "Gothenburg",
-      "url": "https://research.chalmers.se/en/person/frtgb",
-      "focus": "bioenergy; biomass systems; land use; biorefineries; sustainable value chains; lifecycle and climate impacts",
-      "research_fit": 53,
-      "paper1_score": 46,
-      "paper2_score": 54,
-      "trajectory_score": 60,
-      "paper1_dimensions": {
-        "domain": 34,
-        "network": 0,
-        "optimization": 0,
-        "uncertainty": 12,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 37,
-        "network": 0,
-        "investment_methods": 0,
-        "sustainability": 13,
-        "multiobjective": 0
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 25,
-        "supply_chain": 16,
-        "quantitative_methods": 0,
-        "sustainability": 15,
-        "strategic_decisions": 4
-      },
-      "keyword_hits": [
-        "biomass",
-        "crop residue",
-        "biofuel",
-        "biofuels",
-        "bioethanol",
-        "bioenergy",
-        "renewable fuel",
-        "uncertainties",
-        "risk",
-        "sustainable aviation fuel",
-        "aviation fuel",
-        "life cycle assessment",
-        "greenhouse gas",
-        "emissions",
-        "land use",
-        "supply chain",
-        "value chain",
-        "sustainability",
-        "sustainable",
-        "lifecycle",
-        "life cycle",
-        "carbon",
-        "scenario"
-      ],
-      "penalty_hits": [],
-      "why_match": [
-        "Paper 1: domain 34, uncertainty 12",
-        "Paper 2: domain 37, sustainability 13"
-      ],
-      "frontier_score": 27,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 0,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 14,
-        "circular_agri_bioeconomy": 13,
-        "large_scale_methods": 0
-      },
-      "frontier_hits": [
-        "life cycle assessment",
-        "ILUC",
-        "certification",
-        "agricultural waste",
-        "crop residues"
-      ],
-      "frontier_themes": [
-        "lifecycle_policy",
-        "circular_agri_bioeconomy"
-      ],
-      "institution_priority": 95,
-      "country_priority": 92,
-      "country_score": 88,
-      "opening_signals": [],
-      "funding": "Unknown",
-      "funding_evidence": [],
-      "excerpt": "and contact details ORCID Publications (199) Projects (25) Showing 199 publications 2027 Mapping the potential low ILUC risk areas for sustainable aviation fuel production in Brazil Gabriel Palma Petrielli , Daniele de Souza Henzler , Mateus Ferreira Chagas et al Renewable Energy. Vol. 282 Journal article 2026 Fields for food or electricity: revisiting spatial analysis to evaluate land-use priorities for solar siting in Swedish agricult",
-      "page_ok": true,
-      "checked_at": "2026-12-31T14:11:37+00:00",
-      "data_confidence": 88,
-      "is_changed": true,
-      "opening_signal_changed": false,
-      "priority_components": {
-        "research_fit": 53,
-        "frontier": 27,
-        "funding": 0,
-        "supervisor": 100,
-        "institution": 95,
-        "country": 88,
-        "deadline": 25,
-        "confidence": 88,
-        "newness": 40
-      },
-      "strategic_score": 49
-    },
-    {
-      "name": "Bhushan Gopaluni",
-      "university": "University of British Columbia",
-      "country": "Canada",
-      "city": "Vancouver",
-      "url": "https://www.grad.ubc.ca/researcher/13880-gopaluni",
-      "focus": "bioenergy supply-chain optimization; decision-making under uncertainty; process systems",
-      "research_fit": 5,
-      "paper1_score": 34,
-      "paper2_score": 17,
-      "trajectory_score": 84,
-      "paper1_dimensions": {
-        "domain": 20,
-        "network": 0,
-        "optimization": 0,
-        "uncertainty": 14,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 0,
-        "network": 0,
-        "investment_methods": 12,
-        "sustainability": 5,
-        "multiobjective": 0
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 17,
-        "supply_chain": 20,
-        "quantitative_methods": 22,
-        "sustainability": 15,
-        "strategic_decisions": 10
-      },
-      "keyword_hits": [
-        "biomass",
-        "bioenergy",
-        "uncertainty",
-        "uncertainties",
-        "stochastic",
-        "stochastic optimization",
-        "emissions",
-        "supply chain",
-        "supply-chain",
-        "optimization",
-        "sustainability",
-        "sustainable",
-        "carbon",
-        "energy consumption",
-        "capacity",
-        "planning",
-        "scenario"
-      ],
-      "penalty_hits": [
-        "lithium-ion",
-        "quantum",
-        "computer vision",
-        "robotics"
-      ],
-      "why_match": [
-        "Paper 1: domain 20, uncertainty 14",
-        "Paper 2: investment_methods 12, sustainability 5"
-      ],
-      "frontier_score": 9,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 9,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 0,
-        "circular_agri_bioeconomy": 0,
-        "large_scale_methods": 0
-      },
-      "frontier_hits": [
-        "chance constraint"
-      ],
-      "frontier_themes": [
-        "advanced_uncertainty"
-      ],
-      "institution_priority": 97,
-      "country_priority": 96,
-      "country_score": 89,
-      "opening_signals": [],
-      "funding": "Competitive",
-      "funding_evidence": [
-        "fellowship"
-      ],
-      "excerpt": "26) Conventional single-slope solar stills are essential for decentralized freshwater production, yet their performance optimization is limited by small datasets and the nonlinear dynamics of desalination. This doctoral thesis addresses these constraints by developing and evaluating data-efficient supervised machine learning frameworks to predict freshwater productivity (Pstd, L/m²·day). The study integrates a novel high-performance sol",
-      "page_ok": true,
-      "checked_at": "2026-12-31T14:11:37+00:00",
-      "data_confidence": 88,
-      "is_changed": true,
-      "opening_signal_changed": false,
-      "priority_components": {
-        "research_fit": 5,
-        "frontier": 9,
-        "funding": 66,
-        "supervisor": 100,
-        "institution": 97,
-        "country": 89,
-        "deadline": 25,
-        "confidence": 88,
-        "newness": 40
-      },
-      "strategic_score": 41
-    },
-    {
-      "name": "Daniel Tan",
-      "university": "University of Sydney",
-      "country": "Australia",
-      "city": "Sydney",
-      "url": "https://www.sydney.edu.au/news-opinion/news/2020/04/02/tequila-powered-biofuels-more-efficient-than-corn-or-sugar.html",
-      "focus": "agricultural biofuels; feedstocks; bioethanol; sustainability and economic assessment",
-      "research_fit": 27,
-      "paper1_score": 34,
-      "paper2_score": 13,
-      "trajectory_score": 25,
-      "paper1_dimensions": {
-        "domain": 34,
-        "network": 0,
-        "optimization": 0,
-        "uncertainty": 0,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 0,
-        "network": 0,
-        "investment_methods": 0,
-        "sustainability": 13,
-        "multiobjective": 0
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 10,
-        "supply_chain": 0,
-        "quantitative_methods": 0,
-        "sustainability": 15,
-        "strategic_decisions": 0
-      },
-      "keyword_hits": [
-        "biofuel",
-        "biofuels",
-        "bioethanol",
-        "lifecycle assessment",
-        "greenhouse gas",
-        "emissions",
-        "sustainability",
-        "lifecycle"
-      ],
-      "penalty_hits": [],
-      "why_match": [
-        "Paper 1: domain 34",
-        "Paper 2: sustainability 13"
-      ],
-      "frontier_score": 7,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 0,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 7,
-        "circular_agri_bioeconomy": 0,
-        "large_scale_methods": 0
-      },
-      "frontier_hits": [
-        "lifecycle assessment"
-      ],
-      "frontier_themes": [
-        "lifecycle_policy"
-      ],
-      "institution_priority": 96,
-      "country_priority": 98,
-      "country_score": 88,
-      "opening_signals": [],
-      "funding": "Unknown",
-      "funding_evidence": [],
-      "excerpt": "Tequila-powered biofuels more efficient than corn or sugar - The University of Sydney Home / News & opinion / News / April / Tequila-powered biofuels more efficient than corn or sugar Home News & opinion News 2026 Arts & culture Business & economics Campus & community Government & politics Health & medicine Law & society Science & technology Messages from the Vice Chancellor Subscribe News archive Media contacts Find an expert Find an e",
-      "page_ok": true,
-      "checked_at": "2026-12-31T14:11:37+00:00",
-      "data_confidence": 88,
-      "is_changed": true,
-      "opening_signal_changed": false,
-      "priority_components": {
-        "research_fit": 27,
-        "frontier": 7,
-        "funding": 0,
-        "supervisor": 100,
-        "institution": 96,
-        "country": 88,
-        "deadline": 25,
-        "confidence": 88,
-        "newness": 40
-      },
-      "strategic_score": 37
-    },
-    {
-      "name": "Fereshteh Mafakheri",
-      "university": "Concordia University",
-      "country": "Canada",
-      "city": "Montreal",
-      "url": "https://www.concordia.ca/faculty/fereshteh-mafakheri.html",
-      "focus": "bioenergy transition; biomass supply chains; agricultural and forestry waste; decision analytics; logistics",
-      "research_fit": 20,
-      "paper1_score": 20,
-      "paper2_score": 7,
-      "trajectory_score": 34,
-      "paper1_dimensions": {
-        "domain": 20,
-        "network": 0,
-        "optimization": 0,
-        "uncertainty": 0,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 0,
-        "network": 7,
-        "investment_methods": 0,
-        "sustainability": 0,
-        "multiobjective": 0
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 17,
-        "supply_chain": 17,
-        "quantitative_methods": 0,
-        "sustainability": 0,
-        "strategic_decisions": 0
-      },
-      "keyword_hits": [
-        "biomass",
-        "bioenergy",
-        "logistics",
-        "supply chain"
-      ],
-      "penalty_hits": [],
-      "why_match": [
-        "Paper 1: domain 20",
-        "Paper 2: network 7"
-      ],
-      "frontier_score": 0,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 0,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 0,
-        "circular_agri_bioeconomy": 0,
-        "large_scale_methods": 0
-      },
-      "frontier_hits": [],
-      "frontier_themes": [],
-      "institution_priority": 80,
-      "country_priority": 96,
-      "country_score": 89,
-      "opening_signals": [],
-      "funding": "Unknown",
-      "funding_evidence": [],
-      "excerpt": "e Contact information Biography Research Are you the profile owner? Sign in to edit Research areas: Decision Analytics; Bioenergy; Energy Transition; Supply Chain Management; Project Management Contact information Email: f.mafakheri@concordia.ca Websites: Research Lab ENAP LinkedIn ORCID: 0000-0002-7991-4635 Google Scholar: View Google Scholar profile CV: View Fereshteh Mafakheri's CV Biography Education PhD, Decision Sciences (HEC - Un",
-      "page_ok": true,
-      "checked_at": "2026-12-31T14:11:37+00:00",
-      "data_confidence": 88,
-      "is_changed": true,
-      "opening_signal_changed": false,
-      "priority_components": {
-        "research_fit": 20,
-        "frontier": 0,
-        "funding": 0,
-        "supervisor": 100,
-        "institution": 80,
-        "country": 89,
-        "deadline": 25,
-        "confidence": 88,
-        "newness": 40
-      },
-      "strategic_score": 33
-    },
-    {
-      "name": "Luca Urciuoli",
-      "university": "KTH Royal Institute of Technology",
-      "country": "Sweden",
-      "city": "Stockholm",
-      "url": "https://www.kth.se/indek/research/operations-and-suppl",
-      "focus": "resilient and sustainable supply chains; value chain optimisation; logistics; climate risks; operations and supply chain management",
-      "research_fit": 13,
-      "paper1_score": 0,
-      "paper2_score": 7,
-      "trajectory_score": 47,
-      "paper1_dimensions": {
-        "domain": 0,
-        "network": 0,
-        "optimization": 0,
-        "uncertainty": 0,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 0,
-        "network": 7,
-        "investment_methods": 0,
-        "sustainability": 0,
-        "multiobjective": 0
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 0,
-        "supply_chain": 23,
-        "quantitative_methods": 7,
-        "sustainability": 9,
-        "strategic_decisions": 8
-      },
-      "keyword_hits": [
-        "logistics",
-        "supply chain",
-        "value chain",
-        "optimisation",
-        "sustainability",
-        "sustainable",
-        "investment",
-        "planning"
-      ],
-      "penalty_hits": [],
-      "why_match": [
-        "Paper 2: network 7"
-      ],
-      "frontier_score": 0,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 0,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 0,
-        "circular_agri_bioeconomy": 0,
-        "large_scale_methods": 0
-      },
-      "frontier_hits": [],
-      "frontier_themes": [],
-      "institution_priority": 94,
-      "country_priority": 92,
-      "country_score": 88,
-      "opening_signals": [],
-      "funding": "Unknown",
-      "funding_evidence": [],
-      "excerpt": "Operations and supply chain management | KTH Skip to main content Studies Studies close Research Research close Collaboration Collaboration close About KTH About KTH close Library Library close Close Studies Close Research Close Collaboration Close About KTH Close Library Close Main menu Close Studies Main menu Close Research Main menu Close Collaboration Main menu Close About KTH Main menu Close Library Search Search the Student web Se",
-      "page_ok": true,
-      "checked_at": "2026-12-31T14:11:37+00:00",
-      "data_confidence": 88,
-      "is_changed": true,
-      "opening_signal_changed": false,
-      "priority_components": {
-        "research_fit": 13,
-        "frontier": 0,
-        "funding": 0,
-        "supervisor": 100,
-        "institution": 94,
-        "country": 88,
-        "deadline": 25,
-        "confidence": 88,
-        "newness": 40
-      },
-      "strategic_score": 31
-    }
-  ],
-  "top_actionable": [
+  "recent_changed": [
     {
       "fingerprint": "36e07fc2b11c9996294970c2",
       "title": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation",
@@ -1407,7 +909,7 @@
         "country": 88,
         "deadline": 25,
         "confidence": 87,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strong continuation of agricultural/biomass supply-chain network design and optimisation under uncertainty.",
@@ -1424,170 +926,16 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "4eef59ba2282448a7ccb",
+      "content_hash": "80e7bbdf2d8eed69b823",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 71,
+      "strategic_score": 72,
       "actionability_score": 78,
-      "golden_match": false
-    },
-    {
-      "fingerprint": "810e43e9927839634beb31f8",
-      "title": "PhD Optimization of circular Controlled Environment Agricultural Systems.",
-      "source": "WUR PhD jobs",
-      "university": "Wageningen University & Research",
-      "country": "Netherlands",
-      "city": "Wageningen",
-      "institution_priority": 97,
-      "country_priority": 100,
-      "country_score": 89,
-      "kind": "discovered_page",
-      "opportunity_type": "Direct vacancy",
-      "precision_tier": "C",
-      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
-      "core_dimensions": {
-        "domain": 17,
-        "network": 17,
-        "methods": 19,
-        "sustainability": 15
-      },
-      "url": "https://www.wur.nl/en/vacancy/phd-optimization-circular-controlled-environment-agricultural-systems",
-      "research_fit": 40,
-      "paper1_score": 36,
-      "paper2_score": 28,
-      "trajectory_score": 65,
-      "paper1_dimensions": {
-        "domain": 17,
-        "network": 0,
-        "optimization": 19,
-        "uncertainty": 0,
-        "solution_methods": 0
-      },
-      "paper2_dimensions": {
-        "domain": 0,
-        "network": 7,
-        "investment_methods": 0,
-        "sustainability": 13,
-        "multiobjective": 8
-      },
-      "trajectory_dimensions": {
-        "renewable_fuels": 8,
-        "supply_chain": 17,
-        "quantitative_methods": 15,
-        "sustainability": 15,
-        "strategic_decisions": 10
-      },
-      "keyword_hits": [
-        "biomass",
-        "biobased",
-        "mathematical optimization",
-        "operations research",
-        "optimization model",
-        "logistics",
-        "greenhouse gas",
-        "emissions",
-        "land use",
-        "multi-objective optimization",
-        "supply chain",
-        "optimization",
-        "sustainability",
-        "sustainable",
-        "energy consumption",
-        "location",
-        "planning",
-        "scenario"
-      ],
-      "penalty_hits": [],
-      "why_match": [
-        "Paper 1: optimization 19, domain 17",
-        "Paper 2: sustainability 13, multiobjective 8, network 7"
-      ],
-      "frontier_score": 8,
-      "frontier_dimensions": {
-        "advanced_uncertainty": 0,
-        "adaptive_investment": 0,
-        "multimodal_logistics": 0,
-        "technology_portfolio": 0,
-        "lifecycle_policy": 0,
-        "circular_agri_bioeconomy": 0,
-        "large_scale_methods": 8
-      },
-      "frontier_hits": [
-        "large-scale optimization"
-      ],
-      "frontier_themes": [
-        "large_scale_methods"
-      ],
-      "funding": "Confirmed",
-      "funding_evidence": [
-        "fully funded",
-        "funded PhD",
-        "salary",
-        "salary range"
-      ],
-      "funding_amounts": [
-        "€ 3.204",
-        "€ 4.051",
-        "€320",
-        "€405",
-        "€3204 - €4051"
-      ],
-      "funding_model": "salaried",
-      "funding_eligible": true,
-      "funding_score": 100,
-      "funding_certainty": 100,
-      "funding_verdict": "Salaried doctoral employment",
-      "strict_funding_verified": true,
-      "deadline": "",
-      "deadline_evidence": "",
-      "days_to_deadline": null,
-      "deadline_score": 25,
-      "status": "open_or_unknown",
-      "potential_supervisor": "Sander de Leeuw",
-      "supervisor_score": 96,
-      "supervisor_confirmed_on_page": true,
-      "data_confidence": 91,
-      "priority_components": {
-        "research_fit": 40,
-        "frontier": 8,
-        "funding": 100,
-        "supervisor": 96,
-        "institution": 97,
-        "country": 89,
-        "deadline": 25,
-        "confidence": 91,
-        "newness": 10
-      },
-      "fit_reasons": [
-        "Extends the shared operations-research trajectory across renewable-fuel supply chains.",
-        "Strongest dimensions: Paper 1 optimization, Paper 1 domain, Paper 2 sustainability, Paper 2 multiobjective.",
-        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
-        "Supervisor alignment: Sander de Leeuw (named on the page)."
-      ],
-      "watchouts": [
-        "No reliable deadline was detected; check the official page manually."
-      ],
-      "continuation_label": "Strong research-trajectory fit",
-      "next_action": "Low priority",
-      "action_rank": 20,
-      "action_reason": "Keep for reference unless funding or fit evidence improves.",
-      "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
-      "first_seen": "2026-11-30T18:52:38+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
-      "is_new": false,
-      "is_changed": false,
-      "stale": false,
-      "content_hash": "73de52ff36edb56a190c",
-      "structured": false,
-      "date_posted": "",
-      "employment_type": "",
-      "strategic_score": 62,
-      "actionability_score": 75,
       "golden_match": false
     },
     {
@@ -1719,7 +1067,7 @@
         "country": 89,
         "deadline": 25,
         "confidence": 91,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -1735,15 +1083,15 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "23114b5f29dd658d9022",
+      "content_hash": "a84626d45d445b7b8fc5",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 67,
+      "strategic_score": 68,
       "actionability_score": 70,
       "golden_match": false
     },
@@ -1868,7 +1216,7 @@
         "country": 89,
         "deadline": 25,
         "confidence": 87,
-        "newness": 10
+        "newness": 70
       },
       "fit_reasons": [
         "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
@@ -1884,15 +1232,1349 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
-      "is_changed": false,
+      "is_changed": true,
       "stale": false,
-      "content_hash": "eecbabb154964b9989a3",
+      "content_hash": "2031d38ce1f5d726968f",
       "structured": false,
       "date_posted": "",
       "employment_type": "",
-      "strategic_score": 66,
+      "strategic_score": 67,
+      "actionability_score": 69,
+      "golden_match": false
+    }
+  ],
+  "source_warnings": [
+    {
+      "source": "Monash Engineering PhD project directory",
+      "country": "Australia",
+      "url": "https://www.monash.edu/engineering/future-students/graduate-research/phd/projects",
+      "health_score": 5,
+      "health_label": "degraded",
+      "consecutive_failures": 135
+    },
+    {
+      "source": "UNSW HDR research degrees and projects",
+      "country": "Australia",
+      "url": "https://www.unsw.edu.au/research/hdr/our-research-degrees/phd",
+      "health_score": 5,
+      "health_label": "degraded",
+      "consecutive_failures": 135
+    },
+    {
+      "source": "DAAD PhDGermany international doctoral vacancies",
+      "country": "Germany",
+      "url": "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/",
+      "health_score": 49,
+      "health_label": "degraded",
+      "consecutive_failures": 1
+    },
+    {
+      "source": "Monash graduate research scholarships",
+      "country": "Australia",
+      "url": "https://www.monash.edu/graduate-research/study/scholarships",
+      "health_score": 5,
+      "health_label": "degraded",
+      "consecutive_failures": 135
+    },
+    {
+      "source": "University of Melbourne graduate research scholarships",
+      "country": "Australia",
+      "url": "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships",
+      "health_score": 5,
+      "health_label": "degraded",
+      "consecutive_failures": 135
+    }
+  ],
+  "supervisor_changes": [
+    {
+      "name": "Samir Elhedhli",
+      "university": "University of Waterloo",
+      "country": "Canada",
+      "city": "Waterloo",
+      "url": "https://uwaterloo.ca/management-science-engineering/profile/elhedhli",
+      "focus": "logistics; supply-chain design; facility location; large-scale optimization",
+      "research_fit": 32,
+      "paper1_score": 32,
+      "paper2_score": 22,
+      "trajectory_score": 47,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 24,
+        "optimization": 8,
+        "uncertainty": 0,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 22,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 15,
+        "sustainability": 0,
+        "strategic_decisions": 7
+      },
+      "keyword_hits": [
+        "supply chain design",
+        "supply-chain design",
+        "network design",
+        "facility location",
+        "operations research",
+        "logistics",
+        "supply chain",
+        "supply-chain",
+        "optimization",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 24, optimization 8",
+        "Paper 2: network 22"
+      ],
+      "frontier_score": 8,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 8
+      },
+      "frontier_hits": [
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "large_scale_methods"
+      ],
+      "institution_priority": 88,
+      "country_priority": 96,
+      "country_score": 89,
+      "opening_signals": [
+        "graduate students"
+      ],
+      "funding": "Competitive",
+      "funding_evidence": [
+        "fellowship"
+      ],
+      "excerpt": "uture students Undergraduate students Undergraduate students Academic advising Capstone design Co-op and careers Degree planning and enhancement Student life Scholarships and awards Student award recipients Meet our students Graduate students Graduate students Future Students Programs FAQ New Students Training Requirements Current Students Degree Requirements Courses Teaching Assistantship Student Services Student Life Research Areas Ap",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 32,
+        "frontier": 8,
+        "funding": 66,
+        "supervisor": 100,
+        "institution": 88,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 52
+    },
+    {
+      "name": "Yossiri Adulyasak",
+      "university": "HEC Montréal",
+      "country": "Canada",
+      "city": "Montreal",
+      "url": "https://www.hec.ca/en/profs/yossiri.adulyasak.html",
+      "focus": "supply-chain analytics; optimization under uncertainty; large-scale optimization",
+      "research_fit": 53,
+      "paper1_score": 55,
+      "paper2_score": 38,
+      "trajectory_score": 64,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 24,
+        "optimization": 8,
+        "uncertainty": 14,
+        "solution_methods": 5
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 18,
+        "investment_methods": 20,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 25,
+        "sustainability": 4,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "network design",
+        "logistics network",
+        "facility location",
+        "multi-period",
+        "operations research",
+        "robust optimization",
+        "uncertainty",
+        "demand uncertainty",
+        "stochastic",
+        "risk",
+        "decomposition",
+        "logistics",
+        "two-stage stochastic",
+        "stochastic optimization",
+        "supply chain",
+        "supply-chain",
+        "mixed-integer",
+        "optimization",
+        "sustainable",
+        "investment",
+        "capacity",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 24, uncertainty 14, optimization 8",
+        "Paper 2: investment_methods 20, network 18"
+      ],
+      "frontier_score": 51,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 18,
+        "adaptive_investment": 9,
+        "multimodal_logistics": 6,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 10
+      },
+      "frontier_hits": [
+        "multistage stochastic",
+        "adaptive robust",
+        "distributionally robust",
+        "yield uncertainty",
+        "modular capacity",
+        "pipeline",
+        "Benders decomposition",
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty",
+        "large_scale_methods",
+        "adaptive_investment"
+      ],
+      "institution_priority": 86,
+      "country_priority": 96,
+      "country_score": 89,
+      "opening_signals": [],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "cebook Youtube X/Twitter Instagram Breadcrumb Home Faculty Yossiri Adulyasak Yossiri Adulyasak Professor, Department of Logistics and Operations Management Presentation Teaching Publications Awards & Honors Supervision News Presentation Presentation Teaching Publications Awards & Honors Supervision News Image Contact information Email : [email protected] Phone : 514 340-7029 Secretary : 514 340-6716 Fax : 514 340-6834 Office : 5.817 Lis",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 53,
+        "frontier": 51,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 86,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 51
+    },
+    {
+      "name": "Nirajan Shiwakoti",
+      "university": "RMIT University",
+      "country": "Australia",
+      "city": "Melbourne",
+      "url": "https://www.rmit.edu.au/profiles/s/nirajan-shiwakoti",
+      "focus": "sustainable renewable-energy supply chains; biomass; logistics; life-cycle assessment; systems optimisation",
+      "research_fit": 44,
+      "paper1_score": 45,
+      "paper2_score": 20,
+      "trajectory_score": 69,
+      "paper1_dimensions": {
+        "domain": 9,
+        "network": 19,
+        "optimization": 10,
+        "uncertainty": 0,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 7,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 8,
+        "supply_chain": 25,
+        "quantitative_methods": 14,
+        "sustainability": 15,
+        "strategic_decisions": 7
+      },
+      "keyword_hits": [
+        "biomass",
+        "network design",
+        "logistics network",
+        "mathematical optimization",
+        "logistics",
+        "life cycle assessment",
+        "greenhouse gas",
+        "emissions",
+        "decarbonization",
+        "decarbonisation",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainability",
+        "sustainable",
+        "life cycle",
+        "carbon",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 19, optimization 10, domain 9",
+        "Paper 2: sustainability 13, network 7"
+      ],
+      "frontier_score": 19,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 12,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 7,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "multi-modal",
+        "life cycle assessment"
+      ],
+      "frontier_themes": [
+        "multimodal_logistics",
+        "lifecycle_policy"
+      ],
+      "institution_priority": 90,
+      "country_priority": 98,
+      "country_score": 88,
+      "opening_signals": [],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "reers Contact us Our strategy Governance & management Schools & colleges Respect for Australian Indigenous cultures Our locations and facilities Our heritage Regenerative Futures Research Our research Impact Research degrees Facilities Partnerships Find researchers Centres and collaborations Contact Partner Recruit students and graduates Workforce development Collaborate with RMIT Research partnerships Facilities, equipment and services",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 44,
+        "frontier": 19,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 90,
+        "country": 88,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 45
+    },
+    {
+      "name": "Bhushan Gopaluni",
+      "university": "University of British Columbia",
+      "country": "Canada",
+      "city": "Vancouver",
+      "url": "https://www.grad.ubc.ca/researcher/13880-gopaluni",
+      "focus": "bioenergy supply-chain optimization; decision-making under uncertainty; process systems",
+      "research_fit": 5,
+      "paper1_score": 34,
+      "paper2_score": 17,
+      "trajectory_score": 84,
+      "paper1_dimensions": {
+        "domain": 20,
+        "network": 0,
+        "optimization": 0,
+        "uncertainty": 14,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 0,
+        "investment_methods": 12,
+        "sustainability": 5,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 17,
+        "supply_chain": 20,
+        "quantitative_methods": 22,
+        "sustainability": 15,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "biomass",
+        "bioenergy",
+        "uncertainty",
+        "uncertainties",
+        "stochastic",
+        "stochastic optimization",
+        "emissions",
+        "supply chain",
+        "supply-chain",
+        "optimization",
+        "sustainability",
+        "sustainable",
+        "carbon",
+        "energy consumption",
+        "capacity",
+        "planning",
+        "scenario"
+      ],
+      "penalty_hits": [
+        "lithium-ion",
+        "quantum",
+        "computer vision",
+        "robotics"
+      ],
+      "why_match": [
+        "Paper 1: domain 20, uncertainty 14",
+        "Paper 2: investment_methods 12, sustainability 5"
+      ],
+      "frontier_score": 9,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 9,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "chance constraint"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty"
+      ],
+      "institution_priority": 97,
+      "country_priority": 96,
+      "country_score": 89,
+      "opening_signals": [],
+      "funding": "Competitive",
+      "funding_evidence": [
+        "fellowship"
+      ],
+      "excerpt": "26) Conventional single-slope solar stills are essential for decentralized freshwater production, yet their performance optimization is limited by small datasets and the nonlinear dynamics of desalination. This doctoral thesis addresses these constraints by developing and evaluating data-efficient supervised machine learning frameworks to predict freshwater productivity (Pstd, L/m²·day). The study integrates a novel high-performance sol",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 5,
+        "frontier": 9,
+        "funding": 66,
+        "supervisor": 100,
+        "institution": 97,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 41
+    },
+    {
+      "name": "Fatma Gzara",
+      "university": "University of Waterloo",
+      "country": "Canada",
+      "city": "Waterloo",
+      "url": "https://uwaterloo.ca/management-science-engineering/profile/fgzara",
+      "focus": "large-scale optimization; supply-chain analytics; network design; uncertainty",
+      "research_fit": 32,
+      "paper1_score": 36,
+      "paper2_score": 7,
+      "trajectory_score": 53,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 10,
+        "optimization": 8,
+        "uncertainty": 14,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 7,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 21,
+        "sustainability": 0,
+        "strategic_decisions": 7
+      },
+      "keyword_hits": [
+        "network design",
+        "operations research",
+        "uncertainty",
+        "uncertainties",
+        "risk",
+        "logistics",
+        "supply chain",
+        "supply-chain",
+        "optimization",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: uncertainty 14, network 10, optimization 8",
+        "Paper 2: network 7"
+      ],
+      "frontier_score": 8,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 8
+      },
+      "frontier_hits": [
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "large_scale_methods"
+      ],
+      "institution_priority": 88,
+      "country_priority": 96,
+      "country_score": 89,
+      "opening_signals": [
+        "graduate students"
+      ],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "uture students Undergraduate students Undergraduate students Academic advising Capstone design Co-op and careers Degree planning and enhancement Student life Scholarships and awards Student award recipients Meet our students Graduate students Graduate students Future Students Programs FAQ New Students Training Requirements Current Students Degree Requirements Courses Teaching Assistantship Student Services Student Life Research Areas Ap",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 32,
+        "frontier": 8,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 88,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 39
+    },
+    {
+      "name": "Daniel Tan",
+      "university": "University of Sydney",
+      "country": "Australia",
+      "city": "Sydney",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2020/04/02/tequila-powered-biofuels-more-efficient-than-corn-or-sugar.html",
+      "focus": "agricultural biofuels; feedstocks; bioethanol; sustainability and economic assessment",
+      "research_fit": 27,
+      "paper1_score": 34,
+      "paper2_score": 13,
+      "trajectory_score": 25,
+      "paper1_dimensions": {
+        "domain": 34,
+        "network": 0,
+        "optimization": 0,
+        "uncertainty": 0,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 0,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 10,
+        "supply_chain": 0,
+        "quantitative_methods": 0,
+        "sustainability": 15,
+        "strategic_decisions": 0
+      },
+      "keyword_hits": [
+        "biofuel",
+        "biofuels",
+        "bioethanol",
+        "lifecycle assessment",
+        "greenhouse gas",
+        "emissions",
+        "sustainability",
+        "lifecycle"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: domain 34",
+        "Paper 2: sustainability 13"
+      ],
+      "frontier_score": 7,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 7,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "lifecycle assessment"
+      ],
+      "frontier_themes": [
+        "lifecycle_policy"
+      ],
+      "institution_priority": 96,
+      "country_priority": 98,
+      "country_score": 88,
+      "opening_signals": [],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "Tequila-powered biofuels more efficient than corn or sugar - The University of Sydney Library Current students Staff intranet Find an event Give Contact us Study Research Engage with us About us News & opinion Home / News & opinion / News / April / Tequila-powered biofuels more efficient than corn or sugar Home News & opinion News 2026 Arts & culture Business & economics Campus & community Government & politics Health & medicine Law & s",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 27,
+        "frontier": 7,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 96,
+        "country": 88,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 37
+    },
+    {
+      "name": "Fereshteh Mafakheri",
+      "university": "Concordia University",
+      "country": "Canada",
+      "city": "Montreal",
+      "url": "https://www.concordia.ca/faculty/fereshteh-mafakheri.html",
+      "focus": "bioenergy transition; biomass supply chains; agricultural and forestry waste; decision analytics; logistics",
+      "research_fit": 20,
+      "paper1_score": 20,
+      "paper2_score": 7,
+      "trajectory_score": 34,
+      "paper1_dimensions": {
+        "domain": 20,
+        "network": 0,
+        "optimization": 0,
+        "uncertainty": 0,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 7,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 17,
+        "supply_chain": 17,
+        "quantitative_methods": 0,
+        "sustainability": 0,
+        "strategic_decisions": 0
+      },
+      "keyword_hits": [
+        "biomass",
+        "bioenergy",
+        "logistics",
+        "supply chain"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: domain 20",
+        "Paper 2: network 7"
+      ],
+      "frontier_score": 0,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [],
+      "frontier_themes": [],
+      "institution_priority": 80,
+      "country_priority": 96,
+      "country_score": 89,
+      "opening_signals": [],
+      "funding": "Unknown",
+      "funding_evidence": [],
+      "excerpt": "e Contact information Biography Research Are you the profile owner? Sign in to edit Research areas: Decision Analytics; Bioenergy; Energy Transition; Supply Chain Management; Project Management Contact information Email: f.mafakheri@concordia.ca Websites: Research Lab ENAP LinkedIn ORCID: 0000-0002-7991-4635 Google Scholar: View Google Scholar profile CV: View Fereshteh Mafakheri's CV Biography Education PhD, Decision Sciences (HEC - Un",
+      "page_ok": true,
+      "checked_at": "2027-01-01T14:46:52+00:00",
+      "data_confidence": 88,
+      "is_changed": true,
+      "opening_signal_changed": false,
+      "priority_components": {
+        "research_fit": 20,
+        "frontier": 0,
+        "funding": 0,
+        "supervisor": 100,
+        "institution": 80,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 88,
+        "newness": 40
+      },
+      "strategic_score": 33
+    }
+  ],
+  "top_actionable": [
+    {
+      "fingerprint": "36e07fc2b11c9996294970c2",
+      "title": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation",
+      "source": "RMIT sustainable renewable-energy supply-chain project",
+      "university": "RMIT University",
+      "country": "Australia",
+      "city": "Melbourne",
+      "institution_priority": 90,
+      "country_priority": 98,
+      "country_score": 88,
+      "kind": "discovered_page",
+      "opportunity_type": "Funded project",
+      "precision_tier": "A",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 20,
+        "network": 19,
+        "methods": 20,
+        "sustainability": 15
+      },
+      "url": "https://www.rmit.edu.au/about/schools-colleges/engineering/research/research-groups/sustainable-engineering-systems-research-group/projects/life-cycle-assessment",
+      "research_fit": 67,
+      "paper1_score": 78,
+      "paper2_score": 32,
+      "trajectory_score": 79,
+      "paper1_dimensions": {
+        "domain": 20,
+        "network": 19,
+        "optimization": 10,
+        "uncertainty": 14,
+        "solution_methods": 4
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 19,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 17,
+        "supply_chain": 17,
+        "quantitative_methods": 20,
+        "sustainability": 15,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "biomass",
+        "bioenergy",
+        "supply chain design",
+        "operational planning",
+        "mathematical optimisation",
+        "uncertainty",
+        "uncertainties",
+        "Pareto",
+        "logistics",
+        "life cycle assessment",
+        "LCA",
+        "greenhouse gas",
+        "emissions",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainability",
+        "sustainable",
+        "life cycle",
+        "carbon",
+        "capacity",
+        "location",
+        "planning",
+        "scenario"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: domain 20, network 19, uncertainty 14",
+        "Paper 2: network 19, sustainability 13"
+      ],
+      "frontier_score": 19,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 12,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 7,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 0
+      },
+      "frontier_hits": [
+        "maritime transport",
+        "intermodal",
+        "life cycle assessment"
+      ],
+      "frontier_themes": [
+        "multimodal_logistics",
+        "lifecycle_policy"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "stipend"
+      ],
+      "funding_amounts": [],
+      "funding_model": "competitive_full_funding",
+      "funding_eligible": true,
+      "funding_score": 86,
+      "funding_certainty": 86,
+      "funding_verdict": "Funding evidence detected — verify exact coverage",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Seyed Mojib Zahraee",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 87,
+      "priority_components": {
+        "research_fit": 67,
+        "frontier": 19,
+        "funding": 86,
+        "supervisor": 96,
+        "institution": 90,
+        "country": 88,
+        "deadline": 25,
+        "confidence": 87,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strong continuation of agricultural/biomass supply-chain network design and optimisation under uncertainty.",
+        "Strongest dimensions: Paper 1 domain, Paper 2 network, Paper 1 network, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Seyed Mojib Zahraee (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Strong continuation of Paper 1",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation - RMIT University Life Cycle Assessment–Integrated Sustainable Renewable Energy Supply Chain Design and Optimisation SKIP TO CONTENT RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students Alumni Staff Library Online Search field Search Search RMIT Australia RMIT Europe RMIT Global RMIT Vietnam RMIT UP Online Students A",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "80e7bbdf2d8eed69b823",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 72,
+      "actionability_score": 78,
+      "golden_match": false
+    },
+    {
+      "fingerprint": "810e43e9927839634beb31f8",
+      "title": "PhD Optimization of circular Controlled Environment Agricultural Systems.",
+      "source": "WUR PhD jobs",
+      "university": "Wageningen University & Research",
+      "country": "Netherlands",
+      "city": "Wageningen",
+      "institution_priority": 97,
+      "country_priority": 100,
+      "country_score": 89,
+      "kind": "discovered_page",
+      "opportunity_type": "Direct vacancy",
+      "precision_tier": "C",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 17,
+        "network": 17,
+        "methods": 19,
+        "sustainability": 15
+      },
+      "url": "https://www.wur.nl/en/vacancy/phd-optimization-circular-controlled-environment-agricultural-systems",
+      "research_fit": 40,
+      "paper1_score": 36,
+      "paper2_score": 28,
+      "trajectory_score": 65,
+      "paper1_dimensions": {
+        "domain": 17,
+        "network": 0,
+        "optimization": 19,
+        "uncertainty": 0,
+        "solution_methods": 0
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 7,
+        "investment_methods": 0,
+        "sustainability": 13,
+        "multiobjective": 8
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 8,
+        "supply_chain": 17,
+        "quantitative_methods": 15,
+        "sustainability": 15,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "biomass",
+        "biobased",
+        "mathematical optimization",
+        "operations research",
+        "optimization model",
+        "logistics",
+        "greenhouse gas",
+        "emissions",
+        "land use",
+        "multi-objective optimization",
+        "supply chain",
+        "optimization",
+        "sustainability",
+        "sustainable",
+        "energy consumption",
+        "location",
+        "planning",
+        "scenario"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: optimization 19, domain 17",
+        "Paper 2: sustainability 13, multiobjective 8, network 7"
+      ],
+      "frontier_score": 8,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 0,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 8
+      },
+      "frontier_hits": [
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "large_scale_methods"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "fully funded",
+        "funded PhD",
+        "salary",
+        "salary range"
+      ],
+      "funding_amounts": [
+        "€ 3.204",
+        "€ 4.051",
+        "€320",
+        "€405",
+        "€3204 - €4051"
+      ],
+      "funding_model": "salaried",
+      "funding_eligible": true,
+      "funding_score": 100,
+      "funding_certainty": 100,
+      "funding_verdict": "Salaried doctoral employment",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Sander de Leeuw",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 66,
+      "priority_components": {
+        "research_fit": 40,
+        "frontier": 8,
+        "funding": 100,
+        "supervisor": 96,
+        "institution": 97,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 66,
+        "newness": 5
+      },
+      "fit_reasons": [
+        "Extends the shared operations-research trajectory across renewable-fuel supply chains.",
+        "Strongest dimensions: Paper 1 optimization, Paper 1 domain, Paper 2 sustainability, Paper 2 multiobjective.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Sander de Leeuw (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Strong research-trajectory fit",
+      "next_action": "Monitor",
+      "action_rank": 35,
+      "action_reason": "This record was not rediscovered in the current scan; verify the source before acting.",
+      "excerpt": "PhD Optimization of circular Controlled Environment Agricultural Systems. | WUR Skip to content News & Insights Vacancies Current students Library Contact en Themes Biobased and circular society Sustainable food systems Health for all life Sustainable water and land use Biodiversity and resilient ecosystems Climate-proof futures All themes of WUR Study at WUR Bachelor's Master's Engineering Doctorate PhD Education for professionals Disc",
+      "first_seen": "2026-11-30T18:52:38+00:00",
+      "last_seen": "2026-12-31T14:11:37+00:00",
+      "is_new": false,
+      "is_changed": false,
+      "stale": true,
+      "content_hash": "73de52ff36edb56a190c",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 61,
+      "actionability_score": 75,
+      "golden_match": false,
+      "misses": 1
+    },
+    {
+      "fingerprint": "7fc6df5376409cba5da68f4e",
+      "title": "PhD in Administration – Logistics and Operations Management",
+      "source": "HEC Montreal Logistics and Operations PhD",
+      "university": "HEC Montréal",
+      "country": "Canada",
+      "city": "Montreal",
+      "institution_priority": 86,
+      "country_priority": 96,
+      "country_score": 89,
+      "kind": "discovered_page",
+      "opportunity_type": "Research lead",
+      "precision_tier": "B",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 0,
+        "network": 25,
+        "methods": 25,
+        "sustainability": 4
+      },
+      "url": "https://www.hec.ca/en/programs/phd/phd-logistics-and-operations-management",
+      "research_fit": 52,
+      "paper1_score": 63,
+      "paper2_score": 18,
+      "trajectory_score": 64,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 20,
+        "optimization": 16,
+        "uncertainty": 14,
+        "solution_methods": 9
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 18,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 25,
+        "sustainability": 4,
+        "strategic_decisions": 10
+      },
+      "keyword_hits": [
+        "network design",
+        "facility location",
+        "operations research",
+        "optimization model",
+        "robust optimization",
+        "uncertainty",
+        "stochastic",
+        "risk",
+        "Pareto",
+        "decomposition",
+        "logistics",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainable",
+        "capacity",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 20, optimization 16, uncertainty 14",
+        "Paper 2: network 18"
+      ],
+      "frontier_score": 26,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 16,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 10
+      },
+      "frontier_hits": [
+        "distributionally robust",
+        "Benders decomposition",
+        "column generation",
+        "decomposition algorithm",
+        "branch-and-cut",
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty",
+        "large_scale_methods"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "tuition fees",
+        "remuneration"
+      ],
+      "funding_amounts": [
+        "$30,000 per year",
+        "$5,000",
+        "$0",
+        "$1,900",
+        "$1,900 per year"
+      ],
+      "funding_model": "guaranteed_package",
+      "funding_eligible": true,
+      "funding_score": 96,
+      "funding_certainty": 96,
+      "funding_verdict": "Guaranteed / minimum funding package",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Yossiri Adulyasak",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 91,
+      "priority_components": {
+        "research_fit": 52,
+        "frontier": 26,
+        "funding": 96,
+        "supervisor": 96,
+        "institution": 86,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 91,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Yossiri Adulyasak (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Adjacent research fit",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "PhD in Administration – Logistics and Operations Management | HEC Montréal Skip to main content Mon HEC Expand/Collapse user menu Your resources Students Staff Faculty Alumni Businesses Retirees (in French) Popular tools HEC en ligne Webmail and calendar Library IT services Course portal ZoneCours Zone Info online ZoneRecherche Personnel directory fr Toggle search form Menu Close menu Menu Why choose HEC Montréal? Programs Back Undergra",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "a84626d45d445b7b8fc5",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 68,
+      "actionability_score": 70,
+      "golden_match": false
+    },
+    {
+      "fingerprint": "4f446615732a6f41b8b29469",
+      "title": "Doctorat en administration (Ph. D.) – gestion des opérations et de la logistique",
+      "source": "HEC Montreal Logistics and Operations PhD",
+      "university": "HEC Montréal",
+      "country": "Canada",
+      "city": "Montreal",
+      "institution_priority": 86,
+      "country_priority": 96,
+      "country_score": 89,
+      "kind": "discovered_page",
+      "opportunity_type": "Research lead",
+      "precision_tier": "B",
+      "precision_reason": "Core renewable-fuel + network/OR dimensions align with the two-paper trajectory.",
+      "core_dimensions": {
+        "domain": 0,
+        "network": 25,
+        "methods": 25,
+        "sustainability": 4
+      },
+      "url": "https://www.hec.ca/programmes/phd/phd-gestion-operations-et-logistique",
+      "research_fit": 51,
+      "paper1_score": 63,
+      "paper2_score": 18,
+      "trajectory_score": 61,
+      "paper1_dimensions": {
+        "domain": 0,
+        "network": 20,
+        "optimization": 16,
+        "uncertainty": 14,
+        "solution_methods": 9
+      },
+      "paper2_dimensions": {
+        "domain": 0,
+        "network": 18,
+        "investment_methods": 0,
+        "sustainability": 0,
+        "multiobjective": 0
+      },
+      "trajectory_dimensions": {
+        "renewable_fuels": 0,
+        "supply_chain": 25,
+        "quantitative_methods": 25,
+        "sustainability": 4,
+        "strategic_decisions": 7
+      },
+      "keyword_hits": [
+        "network design",
+        "facility location",
+        "operations research",
+        "optimization model",
+        "robust optimization",
+        "uncertainty",
+        "stochastic",
+        "risk",
+        "Pareto",
+        "decomposition",
+        "logistics",
+        "supply chain",
+        "optimization",
+        "optimisation",
+        "sustainable",
+        "location",
+        "planning"
+      ],
+      "penalty_hits": [],
+      "why_match": [
+        "Paper 1: network 20, optimization 16, uncertainty 14",
+        "Paper 2: network 18"
+      ],
+      "frontier_score": 26,
+      "frontier_dimensions": {
+        "advanced_uncertainty": 16,
+        "adaptive_investment": 0,
+        "multimodal_logistics": 0,
+        "technology_portfolio": 0,
+        "lifecycle_policy": 0,
+        "circular_agri_bioeconomy": 0,
+        "large_scale_methods": 10
+      },
+      "frontier_hits": [
+        "distributionally robust",
+        "Benders decomposition",
+        "column generation",
+        "decomposition algorithm",
+        "branch-and-cut",
+        "large-scale optimization"
+      ],
+      "frontier_themes": [
+        "advanced_uncertainty",
+        "large_scale_methods"
+      ],
+      "funding": "Confirmed",
+      "funding_evidence": [
+        "salaried/guaranteed PhD funding model"
+      ],
+      "funding_amounts": [],
+      "funding_model": "guaranteed_package",
+      "funding_eligible": true,
+      "funding_score": 96,
+      "funding_certainty": 96,
+      "funding_verdict": "Guaranteed / minimum funding package",
+      "strict_funding_verified": true,
+      "deadline": "",
+      "deadline_evidence": "",
+      "days_to_deadline": null,
+      "deadline_score": 25,
+      "status": "open_or_unknown",
+      "potential_supervisor": "Yossiri Adulyasak",
+      "supervisor_score": 96,
+      "supervisor_confirmed_on_page": true,
+      "data_confidence": 87,
+      "priority_components": {
+        "research_fit": 51,
+        "frontier": 26,
+        "funding": 96,
+        "supervisor": 96,
+        "institution": 86,
+        "country": 89,
+        "deadline": 25,
+        "confidence": 87,
+        "newness": 70
+      },
+      "fit_reasons": [
+        "Strongest dimensions: Paper 1 network, Paper 2 network, Paper 1 optimization, Paper 1 uncertainty.",
+        "Funding evidence is confirmed/salaried on the source or guaranteed by the configured funding model.",
+        "Supervisor alignment: Yossiri Adulyasak (named on the page)."
+      ],
+      "watchouts": [
+        "No reliable deadline was detected; check the official page manually."
+      ],
+      "continuation_label": "Adjacent research fit",
+      "next_action": "Low priority",
+      "action_rank": 20,
+      "action_reason": "Keep for reference unless funding or fit evidence improves.",
+      "excerpt": "ialisation publient leurs résultats de recherche dans des revues spécialisées de premier plan, telles que : Computers & Operations Research INFORMS Journal on Computing International Journal of Production Economics Operations Research Transportation Science Omega Les prix décernés aux diplômés et diplômées de 3 e cycle témoignent aussi de leur excellence. Le prix de la meilleure thèse de doctorat à HEC Montréal a été remis à : Yossiri A",
+      "first_seen": "2026-08-23T19:15:07+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
+      "is_new": false,
+      "is_changed": true,
+      "stale": false,
+      "content_hash": "2031d38ce1f5d726968f",
+      "structured": false,
+      "date_posted": "",
+      "employment_type": "",
+      "strategic_score": 67,
       "actionability_score": 69,
       "golden_match": false
     },
@@ -2040,7 +2722,7 @@
       "action_reason": "Keep for reference unless funding or fit evidence improves.",
       "excerpt": "re Postdoctoral Fellows Name: Dr. Jiahui Chen Supervisor(s): Dr. Heather MacLean and Dr. Daniel Posen Topic: Integrated decarbonization of Canada’s transportation and electricity systems under large-scale vehicle electrification, using the Temoa energy system optimization model to represent consumer technology adoption and EV charging flexibility Name: Dr. Yamil Andrés Essus Pradel Supervisor(s): Dr. Daniel Posen Topic: Software develop",
       "first_seen": "2026-08-23T19:15:07+00:00",
-      "last_seen": "2026-12-31T14:11:37+00:00",
+      "last_seen": "2027-01-01T14:46:52+00:00",
       "is_new": false,
       "is_changed": false,
       "stale": false,
@@ -2054,15 +2736,15 @@
     }
   ],
   "opportunity_type_counts": {
+    "Direct vacancy": 1,
     "Funded project": 1,
     "Research lead": 2,
-    "Direct vacancy": 1,
     "Program / supervisor lead": 1
   },
   "precision_filter_counts": {
-    "low_research_fit": 529,
-    "insufficient_opportunity_signal": 120,
-    "missing_doctoral_signal": 19,
+    "low_research_fit": 513,
+    "insufficient_opportunity_signal": 107,
+    "missing_doctoral_signal": 18,
     "precision_gate": 5
   },
   "coverage_gaps": [
